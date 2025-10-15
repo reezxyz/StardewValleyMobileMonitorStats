@@ -1,0 +1,9 @@
+{
+  "Name": "Stardew Companion Mod",
+  "Author": "Reez",
+  "Version": "1.0.0",
+  "Description": "Exports player data to JSON every 5 seconds.",
+  "UniqueID": "reez.stardewcompanion",
+  "EntryDll": "StardewCompanionMod.dll",
+  "MinimumApiVersion": "3.0.0"
+}
